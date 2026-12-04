@@ -4,7 +4,6 @@
    Luxury Fashion Editorial Design
 ========================================= */
 
-
 /* CSS VARIABLES */
 
 :root {
@@ -250,3 +249,406 @@ body.home-page main section:nth-of-type(4) img {
     width: 210px;
 }
 
+
+/* =========================================
+   WOMEN PAGE
+   IVORY LUXURY DESIGN
+========================================= */
+
+/* WOMEN PAGE BACKGROUND */
+
+body.women-page {
+    background-color: #F6F0E9;
+    color: #29252B;
+}
+
+/* WOMEN PAGE HEADINGS */
+
+body.women-page section h2 {
+    color: #50345E;
+    font-size: 23px;
+    letter-spacing: 1px;
+    margin: 15px 0;
+}
+
+/* WOMEN PAGE PARAGRAPHS */
+
+body.women-page section p {
+    color: #403747;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* INTRODUCTION SECTION */
+
+body.women-page main section:first-of-type {
+    background-color: #F6F0E9;
+    padding: 25px 15px;
+}
+
+/* FIRST MAIN FASHION IMAGE */
+
+body.women-page main section:first-of-type img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border: none;
+    border-radius: 7px;
+}
+
+/* OUTFIT CATEGORY SECTIONS */
+
+body.women-page main section:not(:first-of-type) {
+    background-color: #F6F0E9;
+    margin: 18px 0;
+    padding: 22px 15px;
+    border-radius: 7px;
+}
+
+/* OUTFIT GALLERY IMAGES */
+
+body.women-page main section:not(:first-of-type) img {
+    width: 240px;
+    max-width: 30%;
+    height: auto;
+    margin: 10px;
+    border: none;
+    border-radius: 7px;
+}
+
+/* WOMEN PAGE DIVIDERS */
+
+body.women-page hr {
+    border-top: 1px solid #D9B7CF;
+}
+
+/* WOMEN PAGE TABLE */
+
+body.women-page table {
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #D9B7CF;
+    background-color: #FFFFFF;
+    color: #35283B;
+    font-size: 13px;
+}
+
+body.women-page th {
+    background-color: #50345E;
+    color: #FFFFFF;
+    padding: 12px;
+}
+
+body.women-page td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #D9B7CF;
+}
+
+body.women-page tr:nth-child(even) {
+    background-color: #F6F0E9;
+}
+
+/* WOMEN PAGE LIST */
+
+body.women-page ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    color: #403747;
+    font-size: 14px;
+}
+
+/* PINTEREST EMBED */
+
+body.women-page iframe {
+    max-width: 100%;
+    border: 3px solid #D9B7CF;
+    border-radius: 7px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 18px 10px;
+    }
+
+    header h1 {
+        font-size: 34px;
+        letter-spacing: 6px;
+    }
+
+    header p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    nav {
+        gap: 30px;
+        padding: 15px 5%;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 18px 8px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    section p {
+        font-size: 13px;
+    }
+
+    section img {
+        width: 230px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .welcome-section {
+        padding: 35px 5%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    body.home-page main section:nth-of-type(4) img {
+        width: 190px;
+    }
+
+
+    /* WOMEN PAGE MOBILE */
+
+    body.women-page section h2 {
+        font-size: 19px;
+    }
+
+    body.women-page main section:first-of-type img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    body.women-page main section:not(:first-of-type) {
+        padding: 18px 8px;
+        margin: 12px 0;
+    }
+
+    body.women-page main section:not(:first-of-type) img {
+        width: 145px;
+        margin: 5px;
+    }
+
+    body.women-page table {
+        width: 100%;
+        font-size: 11px;
+    }
+
+    body.women-page th,
+    body.women-page td {
+        padding: 7px 4px;
+    }
+
+    body.women-page iframe {
+        width: 100%;
+        height: 600px;
+    }
+
+    footer {
+        padding: 18px 10px;
+    }
+}
+/* COMPACT STICKY ELORA HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 8px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 6px;
+    margin: 2px 0;
+}
+
+header p {
+    font-size: 10px;
+    margin: 3px 0;
+}
+
+nav {
+    margin-top: 5px;
+    padding: 8px 5%;
+    gap: 25px;
+}
+/* MEN'S PAGE */
+body.men-page {
+    background-color: #F6F0E9;
+    color: #29252B;
+}
+
+body.men-page section h2,
+body.men-page main > h2 {
+    color: #50345E;
+    font-size: 23px;
+    letter-spacing: 1px;
+    margin: 15px 0;
+}
+
+body.men-page section p {
+    color: #403747;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* INTRO SECTION */
+body.men-page main section:first-of-type {
+    background-color: #F6F0E9;
+    padding: 25px 15px;
+}
+
+body.men-page main section:first-of-type img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border: none;
+    border-radius: 7px;
+}
+
+/* OUTFIT SECTIONS */
+body.men-page main section:not(:first-of-type) {
+    background-color: #F6F0E9;
+    margin: 18px 0;
+    padding: 22px 15px;
+    border-radius: 7px;
+}
+
+body.men-page main section:not(:first-of-type) img {
+    width: auto;
+    max-width: 100%;
+    height: 500px;
+    margin: 10px;
+    border: none;
+    border-radius: 7px;
+}
+/* DIVIDERS */
+body.men-page hr {
+    border-top: 1px solid #D9B7CF;
+}
+
+/* LINKS */
+body.men-page section a {
+    background-color: #50345E;
+    color: #FFFFFF;
+}
+
+body.men-page section a:hover {
+    background-color: #351329;
+    color: #FFFFFF;
+}
+/* MEN'S CHARCOAL TABLE */
+body.men-page table {
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #29252B;
+    background-color: #FFFFFF;
+    color: #352F2B;
+    font-size: 13px;
+}
+
+body.men-page th {
+    background-color: #29252B;
+    color: #FFFFFF;
+    padding: 12px;
+}
+
+body.men-page td {
+    background-color: #FFFFFF;
+    color: #352F2B;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #29252B;
+}
+
+/* IVORY FIRST AND THIRD DATA ROWS */
+body.men-page tr:nth-child(2) td,
+body.men-page tr:nth-child(4) td {
+    background-color: #F6F0E9;
+}
+
+/* STYLE NOTES */
+body.men-page ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    color: #403747;
+    font-size: 14px;
+}
+
+/* PINTEREST VIDEO */
+body.men-page iframe {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border: none;
+    border-radius: 7px;
+}
+
+/* MOBILE SCREEN */
+@media screen and (max-width: 600px) {
+
+    body.men-page section h2,
+    body.men-page main > h2 {
+        font-size: 19px;
+    }
+
+    body.men-page main section:first-of-type img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    body.men-page main section:not(:first-of-type) {
+        padding: 18px 8px;
+        margin: 12px 0;
+    }
+
+    body.men-page main section:not(:first-of-type) img {
+        width: 145px;
+        max-width: 100%;
+        height: auto;
+        margin: 5px;
+    }
+
+    /* MOBILE TABLE */
+    body.men-page table {
+        width: 100%;
+        font-size: 11px;
+    }
+
+    body.men-page th,
+    body.men-page td {
+        padding: 7px 4px;
+    }
+
+    /* MOBILE PINTEREST */
+    body.men-page iframe {
+        width: 100%;
+        height: 600px;
+    }
+}
