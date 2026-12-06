@@ -652,3 +652,42 @@ body.men-page iframe {
         height: 600px;
     }
 }
+/* CENTER PINTEREST EMBEDS */
+body.weather-page iframe {
+    display: block;
+    margin: 20px auto;
+}
+
+/* CENTER BULLET LIST */
+body.weather-page ul {
+    display: table;
+    margin: 15px auto;
+    text-align: left;
+    line-height: 2;
+}
+/* ABOUT PAGE LOGO */
+body.about-page main section:first-of-type img {
+    display: block;
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+/* CENTER PINTEREST AND GOOGLE MAPS */
+body.about-page iframe {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
+
+/* CENTER BULLET LIST */
+body.about-page main section:last-of-type {
+    text-align: center;
+}
+
+body.about-page ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
