@@ -140,7 +140,7 @@ section p {
 /* GENERAL IMAGES */
 
 section img {
-    width: 260px;
+    width: 300px;
     max-width: 100%;
     height: auto;
     border-radius: 7px;
@@ -151,8 +151,7 @@ section img {
 /* HOMEPAGE MAIN IMAGE */
 
 .hero-image {
-    width: 95%;
-    max-width: 1000px;
+    width: 85%;
     height: auto;
     margin: 20px auto;
     display: block;
